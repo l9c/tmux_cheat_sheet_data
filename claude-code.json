@@ -77,56 +77,6 @@
   },
   {
     "cat": "Setup and Access",
-    "desc": "Homebrew installations do not auto-update. Run this to get the latest features and security fixes (use brew upgrade claude-code@latest if you installed that cask).",
-    "command_by_os": {
-      "macos": [
-        "brew upgrade claude-code"
-      ]
-    },
-    "keywords": [
-      "update",
-      "upgrade",
-      "homebrew",
-      "brew",
-      "macos",
-      "package manager"
-    ]
-  },
-  {
-    "cat": "Setup and Access",
-    "desc": "Install Claude Code with WinGet on Windows.",
-    "command_by_os": {
-      "windows": [
-        "winget install Anthropic.ClaudeCode"
-      ]
-    },
-    "keywords": [
-      "install",
-      "setup",
-      "winget",
-      "windows",
-      "package manager",
-      "installation"
-    ]
-  },
-  {
-    "cat": "Setup and Access",
-    "desc": "WinGet installations do not auto-update. Run this command to get the latest features and security fixes.",
-    "command_by_os": {
-      "windows": [
-        "winget upgrade Anthropic.ClaudeCode"
-      ]
-    },
-    "keywords": [
-      "update",
-      "upgrade",
-      "winget",
-      "windows",
-      "package manager"
-    ]
-  },
-  {
-    "cat": "Setup and Access",
     "desc": "Start an interactive Claude Code session in the current project.",
     "command": [
       "claude"
@@ -260,6 +210,102 @@
   },
   {
     "cat": "Setup and Access",
+    "desc": "Install Claude Code with WinGet on Windows.",
+    "command_by_os": {
+      "windows": [
+        "winget install Anthropic.ClaudeCode"
+      ]
+    },
+    "keywords": [
+      "install",
+      "setup",
+      "winget",
+      "windows",
+      "package manager",
+      "installation"
+    ]
+  },
+  {
+    "cat": "Setup and Access",
+    "desc": "WinGet installations do not auto-update. Run this command to get the latest features and security fixes.",
+    "command_by_os": {
+      "windows": [
+        "winget upgrade Anthropic.ClaudeCode"
+      ]
+    },
+    "keywords": [
+      "update",
+      "upgrade",
+      "winget",
+      "windows",
+      "package manager"
+    ]
+  },
+  {
+    "cat": "Setup and Access",
+    "desc": "Homebrew installations do not auto-update. Run this to get the latest features and security fixes (use brew upgrade claude-code@latest if you installed that cask).",
+    "command_by_os": {
+      "macos": [
+        "brew upgrade claude-code"
+      ]
+    },
+    "keywords": [
+      "update",
+      "upgrade",
+      "homebrew",
+      "brew",
+      "macos",
+      "package manager"
+    ]
+  },
+  {
+    "cat": "Setup and Access",
+    "desc": "Install or reinstall the native Claude Code binary. Pass a version number, stable, or latest.",
+    "command": [
+      "claude install stable"
+    ],
+    "keywords": [
+      "install",
+      "reinstall",
+      "native binary",
+      "stable",
+      "latest",
+      "version",
+      "setup"
+    ]
+  },
+  {
+    "cat": "Setup and Access",
+    "desc": "Run read-only installation and settings diagnostics without starting a session.",
+    "command": [
+      "claude doctor"
+    ],
+    "keywords": [
+      "doctor",
+      "diagnostics",
+      "health check",
+      "troubleshoot",
+      "installation",
+      "settings"
+    ]
+  },
+  {
+    "cat": "Setup and Access",
+    "desc": "Generate a long-lived OAuth token for CI and scripts. Requires a Claude subscription.",
+    "command": [
+      "claude setup-token"
+    ],
+    "keywords": [
+      "token",
+      "oauth",
+      "ci",
+      "scripts",
+      "automation",
+      "authentication"
+    ]
+  },
+  {
+    "cat": "Setup and Access",
     "desc": "Sign in to your Anthropic account.",
     "slash": [
       "/login"
@@ -323,48 +369,16 @@
   },
   {
     "cat": "Setup and Access",
-    "desc": "Install or reinstall the native Claude Code binary. Pass a version number, stable, or latest.",
-    "command": [
-      "claude install stable"
+    "desc": "Open a read-only list of the verification programs your account is in, such as the Cyber Verification Program.",
+    "slash": [
+      "/access"
     ],
     "keywords": [
-      "install",
-      "reinstall",
-      "native binary",
-      "stable",
-      "latest",
-      "version",
-      "setup"
-    ]
-  },
-  {
-    "cat": "Setup and Access",
-    "desc": "Run read-only installation and settings diagnostics without starting a session.",
-    "command": [
-      "claude doctor"
-    ],
-    "keywords": [
-      "doctor",
-      "diagnostics",
-      "health check",
-      "troubleshoot",
-      "installation",
-      "settings"
-    ]
-  },
-  {
-    "cat": "Setup and Access",
-    "desc": "Generate a long-lived OAuth token for CI and scripts. Requires a Claude subscription.",
-    "command": [
-      "claude setup-token"
-    ],
-    "keywords": [
-      "token",
-      "oauth",
-      "ci",
-      "scripts",
-      "automation",
-      "authentication"
+      "access",
+      "verification program",
+      "cyber verification",
+      "account programs",
+      "compliance"
     ]
   },
   {
@@ -381,6 +395,22 @@
       "sdk",
       "one-off",
       "exit immediately"
+    ]
+  },
+  {
+    "cat": "Prompting and Input",
+    "desc": "Process piped content in print mode and exit.",
+    "command": [
+      "cat logs.txt | claude -p \"explain\""
+    ],
+    "keywords": [
+      "pipe",
+      "stdin",
+      "piped input",
+      "process file",
+      "non interactive",
+      "automation",
+      "logs"
     ]
   },
   {
@@ -461,7 +491,7 @@
   },
   {
     "cat": "Prompting and Input",
-    "desc": "Cycle through earlier kill-ring entries after pasting.",
+    "desc": "Cycle through earlier kill-ring entries after pasting. On macOS, enable Option as Meta in your terminal.",
     "shortcut": [
       "<kbd>Alt</kbd> + <kbd>Y</kbd>"
     ],
@@ -476,7 +506,7 @@
   },
   {
     "cat": "Prompting and Input",
-    "desc": "Move the cursor back by one word.",
+    "desc": "Move the cursor back by one word. On macOS, enable Option as Meta in your terminal.",
     "shortcut": [
       "<kbd>Alt</kbd> + <kbd>B</kbd>"
     ],
@@ -491,7 +521,7 @@
   },
   {
     "cat": "Prompting and Input",
-    "desc": "Move the cursor forward by one word.",
+    "desc": "Move the cursor forward by one word. On macOS, enable Option as Meta in your terminal.",
     "shortcut": [
       "<kbd>Alt</kbd> + <kbd>F</kbd>"
     ],
@@ -696,7 +726,7 @@
   },
   {
     "cat": "Prompting and Input",
-    "desc": "Create, update, list, or run routines, which execute in the cloud on a schedule. Alias: /routines.",
+    "desc": "Create, update, list, or run cloud scheduled tasks (formerly routines). Alias: /routines.",
     "slash": [
       "/schedule"
     ],
@@ -782,7 +812,7 @@
   },
   {
     "cat": "Prompting and Input",
-    "desc": "Delete to the end of the current word, or to the end of the next word when the cursor is between words.",
+    "desc": "Delete to the end of the current word, or to the end of the next word when the cursor is between words. On macOS, enable Option as Meta in your terminal.",
     "shortcut": [
       "<kbd>Alt</kbd> + <kbd>D</kbd>"
     ],
@@ -865,6 +895,36 @@
       "spend limit",
       "guardrails",
       "automation limits"
+    ]
+  },
+  {
+    "cat": "Prompting and Input",
+    "desc": "Create a Claude Motion animation artifact from your brief; available in the Desktop app and cloud sessions, not the terminal.",
+    "slash": [
+      "/motion",
+      "/motion an explainer of how our deploy pipeline works"
+    ],
+    "keywords": [
+      "motion",
+      "animation",
+      "artifact",
+      "explainer",
+      "brief"
+    ]
+  },
+  {
+    "cat": "Prompting and Input",
+    "desc": "Create a Claude Whiteboards artifact from your brief, such as a service map of the checkout flow.",
+    "slash": [
+      "/whiteboard",
+      "/whiteboard a service map of the checkout flow"
+    ],
+    "keywords": [
+      "whiteboard",
+      "artifact",
+      "diagram",
+      "service map",
+      "brief"
     ]
   },
   {
@@ -1049,11 +1109,7 @@
   },
   {
     "cat": "Sessions and Context",
-    "desc": "Continue the current session in the Claude Code Desktop app (macOS or x64 Windows).",
-    "platforms": [
-      "macos",
-      "windows"
-    ],
+    "desc": "Continue the current session in the Claude Code Desktop app. Requires a Claude subscription.",
     "slash": [
       "/desktop",
       "/app"
@@ -1159,6 +1215,22 @@
   },
   {
     "cat": "Sessions and Context",
+    "desc": "Research the codebase and split a large change into 5 to 30 independent units, then spawn one background subagent per unit in an isolated git worktree. Each subagent implements its unit, runs tests, and opens a PR or reports back. Requires a git repository.",
+    "slash": [
+      "/batch migrate src/ from JavaScript to TypeScript"
+    ],
+    "keywords": [
+      "batch",
+      "parallel changes",
+      "large-scale refactor",
+      "worktree",
+      "background subagents",
+      "orchestrate",
+      "migration"
+    ]
+  },
+  {
+    "cat": "Sessions and Context",
     "desc": "Move the session to a new working directory while keeping the conversation.",
     "slash": [
       "/cd ../other-project"
@@ -1187,7 +1259,7 @@
   },
   {
     "cat": "Sessions and Context",
-    "desc": "Pull a cloud session from claude.ai into this terminal. Opens a picker, then fetches the branch and conversation. Alias: /tp.",
+    "desc": "Pull a cloud session from claude.ai into this terminal. Opens a picker, then loads the conversation. Alias: /tp.",
     "slash": [
       "/teleport"
     ],
@@ -1385,7 +1457,22 @@
   },
   {
     "cat": "Navigation and Control",
-    "desc": "Cancel the current input or generation.",
+    "desc": "Interrupt Claude or close a dialog: stop the current response or tool call mid-turn so you can redirect. On a permission prompt, Esc declines the action.",
+    "shortcut": [
+      "<kbd>Esc</kbd>"
+    ],
+    "keywords": [
+      "interrupt",
+      "stop",
+      "close dialog",
+      "decline permission",
+      "escape",
+      "redirect"
+    ]
+  },
+  {
+    "cat": "Navigation and Control",
+    "desc": "Interrupt the running operation; with nothing running, the first press clears the input (press Up to restore the draft) and a second press exits Claude Code.",
     "shortcut": [
       "<kbd>Ctrl</kbd> + <kbd>C</kbd>"
     ],
@@ -1414,7 +1501,7 @@
   },
   {
     "cat": "Navigation and Control",
-    "desc": "Exit the Claude Code session.",
+    "desc": "Exit the Claude Code session: the first press shows a confirmation hint, and a second press within 800ms exits. When the prompt has text, it deletes the character after the cursor instead.",
     "shortcut": [
       "<kbd>Ctrl</kbd> + <kbd>D</kbd>"
     ],
@@ -1775,6 +1862,40 @@
     ]
   },
   {
+    "cat": "Review and Diagnostics",
+    "desc": "Commit and push your work, open a GitHub pull request if the branch has none, then review the change and watch the PR, pushing fixes for review feedback and failing checks. /ship stop ends the watch.",
+    "slash": [
+      "/ship",
+      "/ship stop"
+    ],
+    "keywords": [
+      "ship",
+      "pull request",
+      "pr",
+      "commit",
+      "push",
+      "watch pr",
+      "fix feedback"
+    ]
+  },
+  {
+    "cat": "Review and Diagnostics",
+    "desc": "Watch your open GitHub pull request and push fixes for review feedback and failing checks, without the review /ship runs first. /steward stop ends the watch. Alias: /ship:steward.",
+    "slash": [
+      "/steward",
+      "/steward stop",
+      "/ship:steward"
+    ],
+    "keywords": [
+      "steward",
+      "pr watch",
+      "pull request",
+      "review feedback",
+      "failing checks",
+      "push fixes"
+    ]
+  },
+  {
     "cat": "Reverse Search",
     "desc": "Start reverse search through command history or cycle through older matches.",
     "shortcut": [
@@ -1845,7 +1966,7 @@
   },
   {
     "cat": "Configuration and Integrations",
-    "desc": "Open the Settings interface, or pass key=value pairs to set a setting directly, such as /config thinking=false or /config model=sonnet.",
+    "desc": "Open the Settings interface, or pass key=value pairs to set a setting directly, such as /config verbose=true or /config model=sonnet.",
     "slash": [
       "/config",
       "/settings",
@@ -2097,7 +2218,7 @@
   },
   {
     "cat": "Configuration and Integrations",
-    "desc": "Configure Claude Code's status line display in your shell prompt.",
+    "desc": "Configure Claude Code's status line; run without arguments to auto-configure from your shell prompt.",
     "slash": [
       "/statusline"
     ],
@@ -2127,7 +2248,7 @@
   },
   {
     "cat": "Configuration and Integrations",
-    "desc": "Switch models without clearing the current prompt.",
+    "desc": "Switch models without clearing the current prompt. On macOS, enable Option as Meta in your terminal.",
     "shortcut_by_os": {
       "macos": "<kbd>Option</kbd> + <kbd>P</kbd>",
       "windows": "<kbd>Alt</kbd> + <kbd>P</kbd>",
@@ -2380,6 +2501,23 @@
   },
   {
     "cat": "Configuration and Integrations",
+    "desc": "Pre-approve tools so they run without prompting, or deny them. Use --tools to restrict which tools are available instead.",
+    "command": [
+      "claude --allowedTools \"Bash(git log *)\" \"Read\"",
+      "claude --disallowedTools \"Bash(rm *)\" \"Edit\""
+    ],
+    "keywords": [
+      "allowed tools",
+      "disallowed tools",
+      "permission rules",
+      "allowlist",
+      "denylist",
+      "auto approve",
+      "permissions"
+    ]
+  },
+  {
+    "cat": "Configuration and Integrations",
     "desc": "Set the effort level for the session at launch: low, medium, high, xhigh, max, or ultracode (model-dependent).",
     "command": [
       "claude --effort high"
@@ -2423,6 +2561,21 @@
   },
   {
     "cat": "Configuration and Integrations",
+    "desc": "Skip all permission prompts; equivalent to --permission-mode bypassPermissions. Intended for sandboxed environments only.",
+    "command": [
+      "claude --dangerously-skip-permissions"
+    ],
+    "keywords": [
+      "bypass permissions",
+      "skip permissions",
+      "dangerously skip",
+      "auto approve",
+      "sandbox",
+      "unattended"
+    ]
+  },
+  {
+    "cat": "Configuration and Integrations",
     "desc": "Load MCP servers from JSON files or strings, optionally ignoring all other MCP configuration.",
     "command": [
       "claude --mcp-config ./mcp.json",
@@ -2452,7 +2605,7 @@
   },
   {
     "cat": "Configuration and Integrations",
-    "desc": "Start in minimal mode for scripts: skip hooks, skills, plugins, MCP servers, and CLAUDE.md discovery.",
+    "desc": "Start in minimal mode for scripts: skip auto-discovery of hooks, skills, custom commands, subagents, MCP servers, auto memory, and CLAUDE.md so scripted calls start faster.",
     "command": [
       "claude --bare -p \"query\""
     ],
@@ -2497,6 +2650,22 @@
   },
   {
     "cat": "Configuration and Integrations",
+    "desc": "Replace the entire system prompt with custom text, or append to the default prompt. Use the -file variants to load from a file.",
+    "command": [
+      "claude --system-prompt \"You are a Python expert\"",
+      "claude --append-system-prompt \"Always use TypeScript\""
+    ],
+    "keywords": [
+      "system prompt",
+      "custom prompt",
+      "append system prompt",
+      "persona",
+      "prompt file",
+      "launch flag"
+    ]
+  },
+  {
+    "cat": "Configuration and Integrations",
     "desc": "Load a plugin from a directory or .zip archive for this session only.",
     "command": [
       "claude --plugin-dir ./my-plugin"
@@ -2521,6 +2690,36 @@
       "validation",
       "print mode",
       "automation"
+    ]
+  },
+  {
+    "cat": "Configuration and Integrations",
+    "desc": "Edit, explain, or tune a Claude Approvals policy file or classifier with a bundled skill.",
+    "slash": [
+      "/claude-approvals",
+      "/claude-approvals explain the current policy"
+    ],
+    "keywords": [
+      "approvals",
+      "policy",
+      "claude approvals",
+      "classifier",
+      "permissions",
+      "tune policy"
+    ]
+  },
+  {
+    "cat": "Configuration and Integrations",
+    "desc": "Add a remote MCP server to your claude.ai account as a connector; claude.ai opens in the browser to finish adding it.",
+    "command": [
+      "claude mcp add --web notion https://mcp.notion.com/mcp"
+    ],
+    "keywords": [
+      "mcp add",
+      "remote mcp",
+      "connector",
+      "claude.ai connector",
+      "web mcp"
     ]
   }
 ]
